@@ -1,0 +1,47 @@
+[
+  {
+    "name": "DISKOMINFO Kota Denpasar",
+    "desc": "SQL Injection - Critical Vulnerabillity Found on subdomain denpasarkota.go.id",
+    "image": "denpasar",
+    "category": ".mern",
+    "links": {
+      "view": "../assets/images/projects/denpasar.png"
+    }
+  },
+  {
+    "name": "DISKOMINFO Kota Pekalongan",
+    "desc": "XSS Cross-Site Scripting - High To Critical Vulnerabillity Found on subdomain pekalongankota.go.id",
+    "image": "pekalongan",
+    "category": ".mern",
+    "links": {
+      "view": "../assets/images/projects/pekalongan.png"
+    }
+  },
+  {
+    "name": "CV Natanetwork CloudAja.ID",
+    "desc": "XSS Cross-Site Scripting - High To Critical Vulnerabillity Found on cloudaja.id",
+    "image": "cloudaja",
+    "category": ".mern",
+    "links": {
+      "view": "../assets/images/projects/cloudaja.png"
+    }
+  },
+  {
+    "name": "Badan Meteorologi, Klimatologi, dan Geofisika",
+    "desc": "XSS Cross-Site Scripting - High To Critical Vulnerabillity Found on subdomain bmkg.go.id",
+    "image": "bmkg",
+    "category": ".mern",
+    "links": {
+      "view": "../assets/images/projects/bmkg.png"
+    }
+  },
+  {
+    "name": "-",
+    "desc": "Just Blank",
+    "image": "blank",
+    "category": ".mern",
+    "links": {
+      "view": "../assets/images/projects/blank.png"
+    }
+  }
+]
